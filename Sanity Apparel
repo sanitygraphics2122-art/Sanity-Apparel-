@@ -1,0 +1,502 @@
+export default function SanityApparel() { return ( <div className="min-h-screen bg-black text-white font-sans"> {/* Header */} <header className="flex justify-between items-center px-6 py-4 border-b border-gray-800"> <h1 className="text-2xl font-bold tracking-wide">Sanity Apparel</h1> <nav className="space-x-6"> <a href="#shop" className="hover:text-gray-400">Shop</a> <a href="#about" className="hover:text-gray-400">About</a> <a href="#contact" className="hover:text-gray-400">Contact</a> </nav> </header>
+
+{/* Hero Section */}
+  <section className="flex flex-col items-center justify-center text-center py-20 px-6 bg-gradient-to-b from-gray-900 to-black">
+    <h2 className="text-4xl md:text-6xl font-extrabold mb-4">Urban Wear. Elevated.</h2>
+    <p className="text-lg md:text-xl text-gray-300 max-w-2xl mb-6">
+      Sanity Apparel by <span className="font-semibold">SanityGraphiksLLC</span> — designed for those who embrace the chaos and wear their story.
+    </p>
+    <a
+      href="https://sanityapparelx.etsy.com"
+      target="_blank"
+      className="bg-white text-black font-semibold px-6 py-3 rounded-2xl hover:bg-gray-200 transition"
+    >
+      Shop Now
+    </a>
+  </section>
+
+  {/* Featured Products */}
+  <section id="shop" className="py-16 px-6">
+    <h3 className="text-3xl font-bold text-center mb-10">Featured Drops</h3>
+    <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      {/* Example Product Cards */}
+      <div className="bg-gray-900 rounded-2xl overflow-hidden shadow-lg">
+        <img src="https://i.etsystatic.com/isblg/yourproduct1.jpg" alt="Product" className="w-full h-64 object-cover" />
+        <div className="p-4">
+          <h4 className="font-semibold mb-2">Embrace the Chaos Tee</h4>
+          <p className="text-gray-400 mb-3">Unisex Deluxe Fit</p>
+          <a
+            href="https://www.etsy.com/listing/4375549579"
+            target="_blank"
+            className="block text-center bg-white text-black py-2 rounded-xl hover:bg-gray-200"
+          >
+            Shop Now
+          </a>
+        </div>
+      </div>
+
+      <div className="bg-gray-900 rounded-2xl overflow-hidden shadow-lg">
+        <img src="https://i.etsystatic.com/isblg/yourproduct2.jpg" alt="Product" className="w-full h-64 object-cover" />
+        <div className="p-4">
+          <h4 className="font-semibold mb-2">Stoner Love Tee</h4>
+          <p className="text-gray-400 mb-3">Graphic Unisex Jersey</p>
+          <a
+            href="https://www.etsy.com/listing/4375599864"
+            target="_blank"
+            className="block text-center bg-white text-black py-2 rounded-xl hover:bg-gray-200"
+          >
+            Shop Now
+          </a>
+        </div>
+      </div>
+
+      <div className="bg-gray-900 rounded-2xl overflow-hidden shadow-lg">
+        <img src="https://i.etsystatic.com/isblg/yourproduct3.jpg" alt="Product" className="w-full h-64 object-cover" />
+        <div className="p-4">
+          <h4 className="font-semibold mb-2">Electric Dreams Tee</h4>
+          <p className="text-gray-400 mb-3">Premium Streetwear</p>
+          <a
+            href="https://www.etsy.com/listing/4375579213"
+            target="_blank"
+            className="block text-center bg-white text-black py-2 rounded-xl hover:bg-gray-200"
+          >
+            Shop Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {/* About */}
+  <section id="about" className="py-16 px-6 bg-gray-950 text-center">
+    <h3 className="text-3xl font-bold mb-6">Our Story</h3>
+    <p className="max-w-3xl mx-auto text-gray-300 text-lg">
+      Sanity Apparel isn’t just clothing — it’s a movement. Every design is crafted by <span className="font-semibold">SanityGraphiksLLC</span>, pushing boundaries and giving voice to the streets. Thank you for being part of the culture.
+    </p>
+  </section>
+
+  {/* Contact */}
+  <section id="contact" className="py-16 px-6 text-center">
+    <h3 className="text-3xl font-bold mb-6">Let’s Connect</h3>
+    <p className="text-gray-400 mb-4">Have questions, collabs, or wholesale inquiries?</p>
+    <a href="mailto:sanitygraphiksllc@gmail.com" className="text-white bg-gray-800 px-6 py-3 rounded-xl hover:bg-gray-700">
+      Email Us
+    </a>
+  </section>
+
+  {/* Footer */}
+  <footer className="py-6 text-center text-gray-500 border-t border-gray-800">
+    © {new Date().getFullYear()} Sanity Apparel. All rights reserved.
+  </footer>
+</div>
+
+); }
+
+/* DEPLOYMENT & NEXT STEPS (ADDED) */
+
+/* Option A — Deploy this React/Tailwind site to Vercel (fast, free tier): */
+
+1. WHAT I WILL PROVIDE NOW
+
+A deploy-ready React component (already in this repo as the default export).
+
+A package.json example, Tailwind config, and simple Vercel-friendly next.config.js or plain CRA scripts depending on your preference.
+
+A README with step-by-step one-click deploy instructions for Vercel (or Netlify).
+
+
+
+2. QUICK DEPLOY STEPS (Vercel)
+
+Create a Vercel account (if you don’t have one) and connect your GitHub.
+
+Push the site to a GitHub repo (I will provide the repo structure & files below).
+
+In Vercel, click "New Project" → import the repo → Deploy. Vercel auto-detects React + Tailwind.
+
+Add environment variables (if any) in Vercel dashboard and point your custom domain.
+
+
+
+3. FILES I WILL ADD (ready-to-paste)
+
+package.json (scripts: start, build, dev)
+
+tailwind.config.js and postcss.config.js
+
+pages/_app.js or src/index.js depending on framework choice (Next.js or CRA)
+
+public/ placeholder images for product cards (you can replace with your Etsy images)
+
+README.md with Git push and Vercel import commands
+
+
+
+4. OPTIONAL: Connect Etsy storefront and embed product links directly (already in product cards). I can add an Etsy API integration later if you want live inventory.
+
+
+
+/* Option B — Convert to standalone Shopify store (more control, built-in checkout): */
+
+1. WHAT I WILL PROVIDE NOW
+
+A Shopify-ready theme layout: Homepage sections (hero, featured products, about, contact), product templates, and theme settings JSON.
+
+A product import CSV template matching Shopify fields so you can import your Etsy products and images.
+
+
+
+2. WHY CHOOSE SHOPIFY
+
+Own checkout, discounts, analytics, shipping settings, and easier scaling.
+
+Option for Printful/Printify integrations for POD or wholesale fulfilment.
+
+
+
+3. QUICK MIGRATION STEPS
+
+Create Shopify account and pick a plan (trial available).
+
+Use Shopify theme upload or the Theme Editor to paste the HTML/CSS/JS I provide.
+
+Import products via CSV (I will provide the CSV template). Replace links to Etsy with your own store links when ready.
+
+
+
+
+/* What I will do immediately (based on your “Yes”) */
+
+I will produce a deploy-ready repo structure (React + Tailwind) with the complete site, plus a README.md containing one-click Vercel instructions and a separate section explaining how to convert to Shopify with a CSV template.
+
+I will also include guidance for custom domain setup, basic SEO meta tags, and simple analytics (privacy-friendly) to track visits.
+
+
+/* ACTION: Repo structure I'll generate now (you can copy-paste) */
+
+package.json
+
+tailwind.config.js
+
+postcss.config.js
+
+src/
+
+pages/_app.js (if Next.js) OR src/index.js (if CRA)
+
+components/Header.jsx
+
+components/Hero.jsx
+
+components/ProductCard.jsx
+
+components/Footer.jsx
+
+pages/index.jsx
+
+
+public/
+
+placeholders for your product images
+
+
+README.md (deploy + Shopify migration steps)
+
+
+/* If you want me to proceed: */
+
+Tell me if you prefer a Next.js (recommended for SEO and Vercel) or Create React App (simpler). If you don’t answer, I will default to Next.js with Tailwind and produce the full repo files here so you can copy them into GitHub and deploy immediately.
+
+
+/* End of addition */
+
+
+---
+
+FULL NEXT.JS + TAILWIND REPO FILES (COPY-PASTE READY)
+
+Below are the full files you can copy into a GitHub repository. Use the structure listed earlier. Replace placeholder images in public/ with your Etsy product images.
+
+
+---
+
+package.json
+
+{
+  "name": "sanity-apparel-site",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "13.5.6",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "10.4.14",
+    "postcss": "8.4.23",
+    "tailwindcss": "3.4.8"
+  }
+}
+
+next.config.js
+
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  reactStrictMode: true,
+  images: {
+    domains: ["i.etsystatic.com", "images.unsplash.com"],
+  },
+}
+
+module.exports = nextConfig
+
+tailwind.config.js
+
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    "./pages/**/*.{js,jsx}",
+    "./components/**/*.{js,jsx}",
+  ],
+  theme: {
+    extend: {},
+  },
+  plugins: [],
+}
+
+postcss.config.js
+
+module.exports = {
+  plugins: {
+    tailwindcss: {},
+    autoprefixer: {},
+  },
+}
+
+pages/_app.js
+
+import '../styles/globals.css'
+
+export default function MyApp({ Component, pageProps }) {
+  return <Component {...pageProps} />
+}
+
+styles/globals.css
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #__next {
+  height: 100%;
+}
+body {
+  background: #000;
+  color: #fff;
+}
+
+pages/index.jsx
+
+import Head from 'next/head'
+import Header from '../components/Header'
+import Hero from '../components/Hero'
+import ProductCard from '../components/ProductCard'
+import Footer from '../components/Footer'
+
+export default function Home() {
+  const products = [
+    {
+      title: 'Embrace the Chaos Tee',
+      desc: 'Unisex Deluxe Fit',
+      img: '/products/chaos.jpg',
+      link: 'https://www.etsy.com/listing/4375549579'
+    },
+    {
+      title: 'Stoner Love Tee',
+      desc: 'Graphic Unisex Jersey',
+      img: '/products/stoner.jpg',
+      link: 'https://www.etsy.com/listing/4375599864'
+    },
+    {
+      title: 'Electric Dreams Tee',
+      desc: 'Premium Streetwear',
+      img: '/products/electric.jpg',
+      link: 'https://www.etsy.com/listing/4375579213'
+    }
+  ]
+
+  return (
+    <div>
+      <Head>
+        <title>Sanity Apparel — Urban Wear</title>
+        <meta name="description" content="Sanity Apparel by SanityGraphiksLLC — Urban clothing that tells a story." />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+      </Head>
+
+      <Header />
+      <Hero />
+
+      <main className="py-12 px-6">
+        <section className="max-w-6xl mx-auto">
+          <h2 className="text-3xl font-bold text-center mb-8">Featured Drops</h2>
+          <div className="grid md:grid-cols-3 gap-8">
+            {products.map((p) => (
+              <ProductCard key={p.title} {...p} />
+            ))}
+          </div>
+        </section>
+
+        <section className="mt-16 bg-gray-900 p-10 rounded-2xl max-w-4xl mx-auto text-center">
+          <h3 className="text-2xl font-bold mb-4">Our Story</h3>
+          <p className="text-gray-300">Sanity Apparel isn’t just clothing — it’s a movement. Every design is crafted by SanityGraphiksLLC, pushing boundaries and giving voice to the streets. Thank you for being part of the culture.</p>
+        </section>
+
+        <section id="contact" className="mt-12 text-center">
+          <h3 className="text-2xl font-bold">Let’s Connect</h3>
+          <p className="text-gray-400 mb-4">Have questions, collabs, or wholesale inquiries?</p>
+          <a href="mailto:sanitygraphiksllc@gmail.com" className="inline-block px-6 py-3 bg-white text-black rounded-2xl">Email Us</a>
+        </section>
+      </main>
+
+      <Footer />
+    </div>
+  )
+}
+
+components/Header.jsx
+
+export default function Header(){
+  return (
+    <header className="flex items-center justify-between px-6 py-4 border-b border-gray-800">
+      <div className="text-2xl font-bold">Sanity Apparel</div>
+      <nav className="space-x-6">
+        <a href="#shop" className="hover:text-gray-400">Shop</a>
+        <a href="#about" className="hover:text-gray-400">About</a>
+        <a href="#contact" className="hover:text-gray-400">Contact</a>
+      </nav>
+    </header>
+  )
+}
+
+components/Hero.jsx
+
+export default function Hero(){
+  return (
+    <section className="flex flex-col items-center justify-center text-center py-20 px-6 bg-gradient-to-b from-black via-gray-900 to-black">
+      <h1 className="text-4xl md:text-6xl font-extrabold mb-4">Urban Wear. Elevated.</h1>
+      <p className="text-lg md:text-xl text-gray-300 max-w-2xl mb-6">Sanity Apparel by <span className="font-semibold">SanityGraphiksLLC</span> — designed for those who embrace the chaos and wear their story.</p>
+      <a href="https://sanityapparelx.etsy.com" target="_blank" rel="noreferrer" className="bg-white text-black font-semibold px-6 py-3 rounded-2xl hover:bg-gray-200">Shop Now</a>
+    </section>
+  )
+}
+
+components/ProductCard.jsx
+
+export default function ProductCard({title, desc, img, link}){
+  return (
+    <div className="bg-gray-900 rounded-2xl overflow-hidden shadow-lg">
+      <div className="w-full h-64 bg-black">
+        <img src={img} alt={title} className="w-full h-full object-cover" />
+      </div>
+      <div className="p-4">
+        <h4 className="font-semibold mb-2">{title}</h4>
+        <p className="text-gray-400 mb-3">{desc}</p>
+        <a href={link} target="_blank" rel="noreferrer" className="block text-center bg-white text-black py-2 rounded-xl">Shop Now</a>
+      </div>
+    </div>
+  )
+}
+
+components/Footer.jsx
+
+export default function Footer(){
+  return (
+    <footer className="py-6 text-center text-gray-500 border-t border-gray-800">
+      © {new Date().getFullYear()} Sanity Apparel. All rights reserved.
+    </footer>
+  )
+}
+
+public/
+
+Create a public/products/ folder and add these placeholder images (replace with your images):
+
+chaos.jpg
+
+stoner.jpg
+
+electric.jpg
+
+
+You can download product images from your Etsy listing pages or use Unsplash placeholders while you wait.
+
+
+---
+
+README.md (one-click deploy + domain)
+
+# Sanity Apparel — Next.js + Tailwind
+
+This repository is a simple Next.js site for Sanity Apparel. It’s optimized for Vercel deployment.
+
+## Quick deploy (Vercel)
+1. Create a GitHub repo and push these files.
+2. Sign in to https://vercel.com and click **New Project** → import your repo.
+3. Vercel auto-detects Next.js. Click Deploy.
+4. Add a custom domain in Vercel dashboard (optional).
+
+## Local dev
+
+```bash
+npm install
+npm run dev
+
+Replacing product images
+
+Replace files in public/products/ with your Etsy images.
+
+Update product links in pages/index.jsx if you want different listings.
+
+
+Optional improvements
+
+Etsy API integration for live inventory
+
+Shopify migration (see SHOPIFY-MIGRATION.csv)
+
+Analytics: add Plausible or Google Analytics (privacy first)
+
+
+
+
+
+---
+
+SHOPIFY-MIGRATION.csv (template)
+
+Handle,Title,Body (HTML),Vendor,Type,Tags,Published,Option1 Name,Option1 Value,Variant SKU,Variant Grams,Variant Inventory Tracker,Variant Inventory Qty,Variant Inventory Policy,Variant Fulfillment Service,Variant Price,Variant Compare At Price,Variant Requires Shipping,Variant Taxable,Image Src
+embrace-the-chaos-tee,Embrace the Chaos Tee,"Unisex deluxe fit tee",Sanity Apparel,Shirts,"urban,graphic",TRUE,Size,S,CHAOS-S,200,,10,deny,manual,24.99,29.99,TRUE,TRUE,https://i.etsystatic.com/isblg/yourproduct1.jpg
+
+Replace the image URL with the hosted image URL (e.g., from your GitHub public/ or a CDN).
+
+
+---
+
+NOTES & NEXT STEPS
+
+After you copy these files into a GitHub repo I can give the exact Vercel import commands or generate a vercel.json if you want a custom build.
+
+If you want me to prepare a Shopify theme zip (Liquid templates + assets) I can generate that next.
+
+
+
+---
+
+End of repo files.
+
